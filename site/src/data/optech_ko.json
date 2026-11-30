@@ -2596,5 +2596,11 @@
     "url": "https://bitcoinops.org/en/newsletters/2026/11/20/",
     "translated_title": "Bitcoin Optech Newsletter #432",
     "translated_content": "[ERROR] Error code: 403 - {'type': 'error', 'error': {'type': 'permission_error', 'message': 'OAuth authentication is currently not allowed for this organization.', 'details': {'error_code': 'oauth_not_allowed_for_organization'}}, 'request_id': 'req_011ChKCkQvnGagENjTVSRiT9'}"
+  },
+  {
+    "title": "Bitcoin Optech Newsletter #433",
+    "url": "https://bitcoinops.org/en/newsletters/2026/11/27/",
+    "translated_title": "Bitcoin Optech Newsletter #433",
+    "translated_content": "[ERROR] Error code: 403 - {'type': 'error', 'error': {'type': 'permission_error', 'message': 'OAuth authentication is currently not allowed for this organization.', 'details': {'error_code': 'oauth_not_allowed_for_organization'}}, 'request_id': 'req_011ChYVQxu799ZmjZAJ4XV4L'}"
   }
 ]
